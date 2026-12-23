@@ -204,9 +204,10 @@ def parse_excel_report(file_path, sheet_name=0):
 
 # --- How to use it ---
 #data_df = parse_excel_report("ExecutionReport_Dummy.xlsx")
-#data_df = parse_excel_report("8445 EXE 20160323.xlsx")
+data_df = parse_excel_report("8445 EXE 20160323.xlsx")
 #data_df = parse_excel_report("8445 SNR 20160323.xlsx")
-data_df = parse_excel_report("8445 PL 20160323.xlsx")
+#data_df = parse_excel_report("8445 PL 20160323.xlsx")
 #data_df = parse_excel_report("SAC OSR 20160323.xlsx")
-print(data_df.head())
+#print(data_df.head())
+print(data_df.to_string())
 print(len(data_df))
